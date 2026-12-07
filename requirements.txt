@@ -1,0 +1,9 @@
+azure-ai-documentintelligence
+azure-core
+python-dotenv
+langchain-text-splitters
+tiktoken
+openai
+langchain
+langchain-openai
+azure-search-documents
